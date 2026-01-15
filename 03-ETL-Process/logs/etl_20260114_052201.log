@@ -1,0 +1,23 @@
+2026-01-14 05:22:05,026 - INFO - ============================================================
+2026-01-14 05:22:05,026 - INFO - STARTING EXTRACTION PHASE
+2026-01-14 05:22:05,026 - INFO - ============================================================
+2026-01-14 05:22:05,026 - INFO - Starting extraction: users
+2026-01-14 05:22:05,035 - WARNING - No users found in MongoDB
+2026-01-14 05:22:05,037 - INFO - Starting extraction: tasks
+2026-01-14 05:22:05,043 - WARNING - No tasks found in MongoDB
+2026-01-14 05:22:05,044 - INFO - Starting extraction: tracks
+2026-01-14 05:22:05,050 - WARNING - No tracks found in MongoDB
+2026-01-14 05:22:05,051 - INFO - Starting extraction: gamifications
+2026-01-14 05:22:05,058 - WARNING - No gamification records found in MongoDB
+2026-01-14 05:22:05,059 - INFO - Starting extraction: challenges
+2026-01-14 05:22:05,067 - WARNING - No challenges found in MongoDB
+2026-01-14 05:22:05,068 - INFO - ============================================================
+2026-01-14 05:22:05,068 - INFO - EXTRACTION PHASE COMPLETE
+2026-01-14 05:22:05,068 - INFO - ============================================================
+2026-01-14 05:22:05,068 - INFO - Summary:
+2026-01-14 05:22:05,069 - INFO -   users: 0 records
+2026-01-14 05:22:05,069 - INFO -   tasks: 0 records
+2026-01-14 05:22:05,069 - INFO -   tracks: 0 records
+2026-01-14 05:22:05,069 - INFO -   gamification: 0 records
+2026-01-14 05:22:05,069 - INFO -   challenges: 0 records
+2026-01-14 05:22:05,069 - INFO - Staging directory: C:\Users\21629\OneDrive\Desktop\Project Direction\BI-Project\03-ETL-Process\staging

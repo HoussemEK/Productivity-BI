@@ -1,0 +1,118 @@
+2026-01-14 05:35:58,958 - INFO - ======================================================================
+2026-01-14 05:35:58,958 - INFO -    PROJECT DIRECTION - ETL PIPELINE
+2026-01-14 05:35:58,960 - INFO - ======================================================================
+2026-01-14 05:35:58,961 - INFO - 
+[PHASE 1/3] EXTRACTION
+2026-01-14 05:35:58,961 - INFO - --------------------------------------------------
+2026-01-14 05:35:58,961 - INFO - ============================================================
+2026-01-14 05:35:58,961 - INFO - STARTING EXTRACTION PHASE
+2026-01-14 05:35:58,961 - INFO - ============================================================
+2026-01-14 05:35:58,962 - INFO - Starting extraction: users
+2026-01-14 05:35:58,995 - WARNING - No users found in MongoDB
+2026-01-14 05:35:58,997 - INFO - Starting extraction: tasks
+2026-01-14 05:35:59,041 - WARNING - No tasks found in MongoDB
+2026-01-14 05:35:59,042 - INFO - Starting extraction: tracks
+2026-01-14 05:35:59,049 - WARNING - No tracks found in MongoDB
+2026-01-14 05:35:59,049 - INFO - Starting extraction: gamifications
+2026-01-14 05:35:59,075 - WARNING - No gamification records found in MongoDB
+2026-01-14 05:35:59,076 - INFO - Starting extraction: challenges
+2026-01-14 05:35:59,120 - WARNING - No challenges found in MongoDB
+2026-01-14 05:35:59,120 - WARNING - MongoDB returned 0 records - using fallback
+2026-01-14 05:35:59,121 - INFO - MongoDB unavailable - using pre-exported CSV files from raw-data
+2026-01-14 05:35:59,124 - INFO - Copied users.csv to staging (50 records)
+2026-01-14 05:35:59,139 - INFO - Copied tasks.csv to staging (2701 records)
+2026-01-14 05:35:59,154 - INFO - Copied tracks.csv to staging (179 records)
+2026-01-14 05:35:59,157 - INFO - Copied gamification.csv to staging (50 records)
+2026-01-14 05:35:59,172 - INFO - Copied challenges.csv to staging (576 records)
+2026-01-14 05:35:59,173 - INFO - ============================================================
+2026-01-14 05:35:59,173 - INFO - EXTRACTION PHASE COMPLETE
+2026-01-14 05:35:59,173 - INFO - ============================================================
+2026-01-14 05:35:59,174 - INFO - Summary:
+2026-01-14 05:35:59,174 - INFO -   users: 50 records
+2026-01-14 05:35:59,174 - INFO -   tasks: 2701 records
+2026-01-14 05:35:59,174 - INFO -   tracks: 179 records
+2026-01-14 05:35:59,174 - INFO -   gamification: 50 records
+2026-01-14 05:35:59,174 - INFO -   challenges: 576 records
+2026-01-14 05:35:59,175 - INFO - Staging directory: C:\Users\21629\OneDrive\Desktop\Project Direction\BI-Project\03-ETL-Process\staging
+2026-01-14 05:35:59,175 - INFO - 
+[PHASE 2/3] TRANSFORMATION
+2026-01-14 05:35:59,175 - INFO - --------------------------------------------------
+2026-01-14 05:35:59,175 - INFO - ============================================================
+2026-01-14 05:35:59,175 - INFO - STARTING TRANSFORMATION PHASE
+2026-01-14 05:35:59,175 - INFO - ============================================================
+2026-01-14 05:35:59,175 - INFO - Starting transformation: DimDate
+2026-01-14 05:35:59,188 - INFO - Generated 731 date records (2024-01-01 to 2025-12-31)
+2026-01-14 05:35:59,189 - INFO - Starting transformation: DimUser
+2026-01-14 05:35:59,192 - INFO - Loaded 50 users, 50 gamification records
+2026-01-14 05:35:59,202 - INFO - Transformed 50 user dimension records
+2026-01-14 05:35:59,203 - INFO - Starting transformation: DimTrack
+2026-01-14 05:35:59,205 - INFO - Loaded 179 tracks
+2026-01-14 05:35:59,211 - INFO - Transformed 179 track dimension records
+2026-01-14 05:35:59,212 - INFO - Starting transformation: FactTaskActivity
+2026-01-14 05:35:59,253 - INFO - Loaded 2701 tasks for transformation
+2026-01-14 05:36:02,258 - INFO - Transformed 2701 fact records (skipped 0 orphan records)
+2026-01-14 05:36:02,260 - INFO - Completion rate: 59.9% (1619/2701)
+2026-01-14 05:36:02,261 - INFO - Generating data quality report...
+2026-01-14 05:36:02,287 - INFO - Quality report saved to C:\Users\21629\OneDrive\Desktop\Project Direction\BI-Project\03-ETL-Process\quality-reports\quality_report_20260114_053602.md
+2026-01-14 05:36:02,287 - INFO - ============================================================
+2026-01-14 05:36:02,288 - INFO - TRANSFORMATION PHASE COMPLETE
+2026-01-14 05:36:02,288 - INFO - ============================================================
+2026-01-14 05:36:02,288 - INFO - Summary:
+2026-01-14 05:36:02,288 - INFO -   DimDate: 731 records (success)
+2026-01-14 05:36:02,288 - INFO -   DimUser: 50 records (success)
+2026-01-14 05:36:02,288 - INFO -   DimTrack: 179 records (success)
+2026-01-14 05:36:02,289 - INFO -   FactTaskActivity: 2701 records (success)
+2026-01-14 05:36:02,289 - INFO - 
+[PHASE 3/3] LOADING
+2026-01-14 05:36:02,289 - INFO - --------------------------------------------------
+2026-01-14 05:36:02,290 - INFO - ============================================================
+2026-01-14 05:36:02,290 - INFO - STARTING LOADING PHASE
+2026-01-14 05:36:02,290 - INFO - Target: C:\Users\21629\OneDrive\Desktop\Project Direction\BI-Project\04-Data-Warehouse\direction_dw.db
+2026-01-14 05:36:02,290 - INFO - ============================================================
+2026-01-14 05:36:02,291 - INFO - ============================================================
+2026-01-14 05:36:02,291 - INFO - LOADING DIMENSION TABLES
+2026-01-14 05:36:02,291 - INFO - ============================================================
+2026-01-14 05:36:02,292 - INFO - Ensuring database schema exists...
+2026-01-14 05:36:02,292 - INFO - Database schema verified
+2026-01-14 05:36:02,293 - INFO - Loading DimPriority...
+2026-01-14 05:36:02,302 - INFO - Loaded 3 priority records
+2026-01-14 05:36:02,302 - INFO - Loading DimDate...
+2026-01-14 05:36:02,370 - INFO - Loaded 731 date records
+2026-01-14 05:36:02,370 - INFO - Loading DimUser...
+2026-01-14 05:36:02,384 - INFO - Loaded 50 user records
+2026-01-14 05:36:02,385 - INFO - Loading DimTrack...
+2026-01-14 05:36:02,411 - INFO - Loaded 180 track records (including 'No Track')
+2026-01-14 05:36:02,411 - INFO - ============================================================
+2026-01-14 05:36:02,411 - INFO - DIMENSION LOADING COMPLETE
+2026-01-14 05:36:02,412 - INFO - ============================================================
+2026-01-14 05:36:02,412 - INFO -   DimPriority: 3 records
+2026-01-14 05:36:02,414 - INFO -   DimDate: 731 records
+2026-01-14 05:36:02,414 - INFO -   DimUser: 50 records
+2026-01-14 05:36:02,414 - INFO -   DimTrack: 180 records
+2026-01-14 05:36:02,415 - INFO - ============================================================
+2026-01-14 05:36:02,415 - INFO - LOADING FACT TABLES
+2026-01-14 05:36:02,415 - INFO - ============================================================
+2026-01-14 05:36:02,417 - INFO - Loading FactTaskActivity...
+2026-01-14 05:36:02,614 - INFO - Loaded 2701 fact records (0 errors)
+2026-01-14 05:36:02,614 - INFO - ============================================================
+2026-01-14 05:36:02,615 - INFO - FACT LOADING COMPLETE
+2026-01-14 05:36:02,615 - INFO - ============================================================
+2026-01-14 05:36:02,615 - INFO -   FactTaskActivity: 2701 records
+2026-01-14 05:36:02,615 - INFO - Verifying data warehouse...
+2026-01-14 05:36:02,618 - INFO - Data Warehouse Verification:
+2026-01-14 05:36:02,618 - INFO -   DimPriority: 3 records
+2026-01-14 05:36:02,619 - INFO -   DimDate: 731 records
+2026-01-14 05:36:02,619 - INFO -   DimUser: 50 records
+2026-01-14 05:36:02,619 - INFO -   DimTrack: 180 records
+2026-01-14 05:36:02,619 - INFO -   FactTaskActivity: 2701 records
+2026-01-14 05:36:02,619 - INFO - ============================================================
+2026-01-14 05:36:02,619 - INFO - LOADING PHASE COMPLETE
+2026-01-14 05:36:02,620 - INFO - Duration: 0.3 seconds
+2026-01-14 05:36:02,620 - INFO - ============================================================
+2026-01-14 05:36:02,620 - INFO - Generating execution report...
+2026-01-14 05:36:02,621 - INFO - Execution report saved to C:\Users\21629\OneDrive\Desktop\Project Direction\BI-Project\03-ETL-Process\quality-reports\execution_report_20260114_053602.md
+2026-01-14 05:36:02,621 - INFO - 
+======================================================================
+2026-01-14 05:36:02,621 - INFO -    PIPELINE COMPLETE
+2026-01-14 05:36:02,621 - INFO -    Total Duration: 3.7 seconds
+2026-01-14 05:36:02,622 - INFO - ======================================================================

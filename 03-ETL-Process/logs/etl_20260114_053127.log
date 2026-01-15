@@ -1,0 +1,44 @@
+2026-01-14 05:31:28,328 - INFO - ============================================================
+2026-01-14 05:31:28,329 - INFO - STARTING LOADING PHASE
+2026-01-14 05:31:28,329 - INFO - Target: C:\Users\21629\OneDrive\Desktop\Project Direction\BI-Project\04-Data-Warehouse\direction_dw.db
+2026-01-14 05:31:28,329 - INFO - ============================================================
+2026-01-14 05:31:28,330 - INFO - ============================================================
+2026-01-14 05:31:28,330 - INFO - LOADING DIMENSION TABLES
+2026-01-14 05:31:28,330 - INFO - ============================================================
+2026-01-14 05:31:28,334 - INFO - Ensuring database schema exists...
+2026-01-14 05:31:28,380 - INFO - Database schema verified
+2026-01-14 05:31:28,381 - INFO - Loading DimPriority...
+2026-01-14 05:31:28,390 - INFO - Loaded 3 priority records
+2026-01-14 05:31:28,390 - INFO - Loading DimDate...
+2026-01-14 05:31:28,444 - INFO - Loaded 731 date records
+2026-01-14 05:31:28,444 - INFO - Loading DimUser...
+2026-01-14 05:31:28,457 - INFO - Loaded 50 user records
+2026-01-14 05:31:28,458 - INFO - Loading DimTrack...
+2026-01-14 05:31:28,479 - INFO - Loaded 180 track records (including 'No Track')
+2026-01-14 05:31:28,480 - INFO - ============================================================
+2026-01-14 05:31:28,480 - INFO - DIMENSION LOADING COMPLETE
+2026-01-14 05:31:28,480 - INFO - ============================================================
+2026-01-14 05:31:28,481 - INFO -   DimPriority: 3 records
+2026-01-14 05:31:28,481 - INFO -   DimDate: 731 records
+2026-01-14 05:31:28,481 - INFO -   DimUser: 50 records
+2026-01-14 05:31:28,481 - INFO -   DimTrack: 180 records
+2026-01-14 05:31:28,481 - INFO - ============================================================
+2026-01-14 05:31:28,481 - INFO - LOADING FACT TABLES
+2026-01-14 05:31:28,481 - INFO - ============================================================
+2026-01-14 05:31:28,483 - INFO - Loading FactTaskActivity...
+2026-01-14 05:31:28,673 - INFO - Loaded 2701 fact records (0 errors)
+2026-01-14 05:31:28,674 - INFO - ============================================================
+2026-01-14 05:31:28,674 - INFO - FACT LOADING COMPLETE
+2026-01-14 05:31:28,674 - INFO - ============================================================
+2026-01-14 05:31:28,674 - INFO -   FactTaskActivity: 2701 records
+2026-01-14 05:31:28,675 - INFO - Verifying data warehouse...
+2026-01-14 05:31:28,679 - INFO - Data Warehouse Verification:
+2026-01-14 05:31:28,679 - INFO -   DimPriority: 3 records
+2026-01-14 05:31:28,680 - INFO -   DimDate: 731 records
+2026-01-14 05:31:28,680 - INFO -   DimUser: 50 records
+2026-01-14 05:31:28,680 - INFO -   DimTrack: 180 records
+2026-01-14 05:31:28,680 - INFO -   FactTaskActivity: 2701 records
+2026-01-14 05:31:28,680 - INFO - ============================================================
+2026-01-14 05:31:28,681 - INFO - LOADING PHASE COMPLETE
+2026-01-14 05:31:28,681 - INFO - Duration: 0.4 seconds
+2026-01-14 05:31:28,681 - INFO - ============================================================

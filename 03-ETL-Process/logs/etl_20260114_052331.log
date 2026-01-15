@@ -1,0 +1,30 @@
+2026-01-14 05:23:32,183 - INFO - ============================================================
+2026-01-14 05:23:32,183 - INFO - STARTING EXTRACTION PHASE
+2026-01-14 05:23:32,185 - INFO - ============================================================
+2026-01-14 05:23:32,185 - INFO - Starting extraction: users
+2026-01-14 05:23:32,194 - WARNING - No users found in MongoDB
+2026-01-14 05:23:32,197 - INFO - Starting extraction: tasks
+2026-01-14 05:23:32,203 - WARNING - No tasks found in MongoDB
+2026-01-14 05:23:32,205 - INFO - Starting extraction: tracks
+2026-01-14 05:23:32,211 - WARNING - No tracks found in MongoDB
+2026-01-14 05:23:32,214 - INFO - Starting extraction: gamifications
+2026-01-14 05:23:32,233 - WARNING - No gamification records found in MongoDB
+2026-01-14 05:23:32,234 - INFO - Starting extraction: challenges
+2026-01-14 05:23:32,241 - WARNING - No challenges found in MongoDB
+2026-01-14 05:23:32,242 - WARNING - MongoDB returned 0 records - using fallback
+2026-01-14 05:23:32,242 - INFO - MongoDB unavailable - using pre-exported CSV files from raw-data
+2026-01-14 05:23:32,245 - INFO - Copied users.csv to staging (50 records)
+2026-01-14 05:23:32,261 - INFO - Copied tasks.csv to staging (2701 records)
+2026-01-14 05:23:32,280 - INFO - Copied tracks.csv to staging (179 records)
+2026-01-14 05:23:32,283 - INFO - Copied gamification.csv to staging (50 records)
+2026-01-14 05:23:32,300 - INFO - Copied challenges.csv to staging (576 records)
+2026-01-14 05:23:32,300 - INFO - ============================================================
+2026-01-14 05:23:32,301 - INFO - EXTRACTION PHASE COMPLETE
+2026-01-14 05:23:32,301 - INFO - ============================================================
+2026-01-14 05:23:32,301 - INFO - Summary:
+2026-01-14 05:23:32,301 - INFO -   users: 50 records
+2026-01-14 05:23:32,301 - INFO -   tasks: 2701 records
+2026-01-14 05:23:32,301 - INFO -   tracks: 179 records
+2026-01-14 05:23:32,302 - INFO -   gamification: 50 records
+2026-01-14 05:23:32,302 - INFO -   challenges: 576 records
+2026-01-14 05:23:32,302 - INFO - Staging directory: C:\Users\21629\OneDrive\Desktop\Project Direction\BI-Project\03-ETL-Process\staging

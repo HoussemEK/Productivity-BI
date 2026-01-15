@@ -1,0 +1,16 @@
+2026-01-14 05:27:35,341 - INFO - ============================================================
+2026-01-14 05:27:35,342 - INFO - STARTING TRANSFORMATION PHASE
+2026-01-14 05:27:35,342 - INFO - ============================================================
+2026-01-14 05:27:35,342 - INFO - Starting transformation: DimDate
+2026-01-14 05:27:35,357 - INFO - Generated 731 date records (2024-01-01 to 2025-12-31)
+2026-01-14 05:27:35,357 - INFO - Starting transformation: DimUser
+2026-01-14 05:27:35,360 - INFO - Loaded 50 users, 50 gamification records
+2026-01-14 05:27:35,368 - INFO - Transformed 50 user dimension records
+2026-01-14 05:27:35,369 - INFO - Starting transformation: DimTrack
+2026-01-14 05:27:35,371 - INFO - Loaded 179 tracks
+2026-01-14 05:27:35,377 - INFO - Transformed 179 track dimension records
+2026-01-14 05:27:35,378 - INFO - Starting transformation: FactTaskActivity
+2026-01-14 05:27:35,420 - INFO - Loaded 2701 tasks for transformation
+2026-01-14 05:27:38,466 - INFO - Transformed 2701 fact records (skipped 0 orphan records)
+2026-01-14 05:27:38,467 - INFO - Completion rate: 59.9% (1619/2701)
+2026-01-14 05:27:38,468 - INFO - Generating data quality report...
